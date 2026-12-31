@@ -1,0 +1,30 @@
+STUDY STRIDE · PRE-SEE PRIORITY UPDATE
+
+Your fixed Pre-SEE focus ranking is:
+1. O-Maths
+2. Nepali
+3. C-Maths
+4. Social Studies
+5. Science
+6. English
+7. Computer
+
+What changed:
+- Rebuilt the 14-day Study Plan around your Pre-SEE priority order.
+- Updated the dashboard's daily mission to follow the new cycle.
+- Updated subject ordering across the app's subject selectors, question bank, mastery, flashcards, AI study studio, mistake book, exams and Knowledge Vault.
+- Updated the SEE Command Centre's syllabus, overview and flexible task queue to keep your chosen ranking fixed. Chapter weakness can guide what to study inside a subject, but cannot reorder the subjects.
+- Added a strict daily template with more time for higher-ranked subjects.
+- Preserved the existing app data. New Study Plan completion tracking uses a separate preSEECompletedDays field, so your old completedDays history is retained rather than incorrectly marking the new plan complete.
+- Kept the existing localStorage key and save pipeline.
+
+Install:
+1. Back up/download your current repository first.
+2. Extract this ZIP.
+3. Replace only index.html and service-worker.js in the repository root.
+4. Keep every other existing project file and asset.
+5. Commit and push the changes, then wait for GitHub Pages to deploy.
+6. Open StudyStride and hard-refresh. If the old version remains, close and reopen the site so the updated service worker can take over.
+
+Data safety:
+The update does not intentionally clear or overwrite your existing tasks, notes, vault, flashcards, mastery, questions, workouts, or other saved records. As with any app update, make a backup first.
